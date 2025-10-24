@@ -1,0 +1,19 @@
+.logo-image {
+       display: flex;
+       width: 50%;
+       align-self: center;
+    }
+
+.product {
+    display: flex;
+    justify-content: space-around;
+}
+
+.product-image {
+        height: 300px;
+}
+
+.footer {
+    display: flex;
+    align-content: flex-end;
+}
